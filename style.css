@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+nav{
+    display: flex;
+    justify-content: end;
+    margin-right: 20px;
+    gap: 30px;
+    background-color: black;
+    padding-top: 20px;
+
+
+}
+
+header{
+    background-color: black;
+    height: 70px;
+
+}
+
+a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+
+}
+
+.button-nav{
+    height: 30px;
+    width: 100px;
+    border-radius: 10px;
+    background-color: #003459;
+    color: #C7A008;
+
+}
+
+a:hover{
+    color: rgb(119, 119, 119);
+}
+
+.button-nav:hover{
+
+}
+
+
+.title{
+    
+
+}
+
+.formulario{
+    display:flex ;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    
+}
+
+.img-nav{
+    display: flex;
+    justify-content: start;
+}
